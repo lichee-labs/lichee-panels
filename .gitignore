@@ -1,0 +1,14 @@
+# Private signing key: never commit
+signing/
+*.p12
+*.jks
+*.keystore
+# Build output; APKs are attached to GitHub releases instead
+build/
+apk/
+release/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml

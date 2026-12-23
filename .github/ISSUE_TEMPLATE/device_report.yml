@@ -1,0 +1,9 @@
+name: Device report
+description: Tell us how it runs on your phone
+body:
+  - type: input
+    attributes: { label: "Phone, Android version and launcher" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What worked and what didn't }
+    validations: { required: true }

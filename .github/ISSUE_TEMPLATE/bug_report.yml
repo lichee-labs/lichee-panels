@@ -1,0 +1,13 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: "What you did, what you expected and what you got" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Phone and Android version, placeholder: "Pixel 11 Pro XL, API 37" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Lichee Panels version, placeholder: "0.3.3" }
+    validations: { required: true }

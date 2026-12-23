@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lichee_night">#FF1E0C12</color>
+    <style name="Lichee" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/lichee_night</item>
+        <item name="android:colorAccent">#FFE8476A</item>
+    </style>
+</resources>

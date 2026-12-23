@@ -1,0 +1,7 @@
+name: Idea
+description: Suggest a feature. No coding needed.
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: What would you like it to do }
+    validations: { required: true }
