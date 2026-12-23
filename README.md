@@ -7,7 +7,9 @@
   <a href="#license">License</a>
 </p>
 
-Lichee Panels puts a small lychee on the edge of your Android screen. Swipe it in from any app and your favourite apps are right there. It learns which ones you use most, so there's no list to build first.
+**Miss Samsung Edge Panels on your Pixel?** Swipe in a tiny lychee and your favorite apps are already waiting.
+
+Lichee Panels puts a small lychee on the edge of your Android screen. Swipe it in from any app and your favorite apps are right there. It learns which ones you use most, so there's no list to build first.
 
 <p align="center"><img src="docs/panel.svg" alt="The panel: nine learned apps in a three by three grid, My apps, and the lesser drawer" width="290"><br><sub>Illustration with sample apps. Yours fills with the apps you use.</sub></p>
 
@@ -63,7 +65,7 @@ One phone so far: a **Google Pixel 11 Pro XL** on Android 17 (API 37), with gest
 | Checked on the phone | Not checked on the phone yet |
 |---|---|
 | Opening over other apps by swipe and tap | Hiding the handle, Never suggest, the short smart row |
-| Closing by Back, tapping outside and swiping | Vibration and battery saver behaviour |
+| Closing by Back, tapping outside and swiping | Vibration and battery saver behavior |
 | Learned apps, Recent, pin, demote, restore | Using the panel without usage access |
 | Launching apps and the app picker list | Closing on rotation, screen off or Home |
 | Data surviving force-stop, reboot and updates | Phones from other makers, foldables and tablets |
